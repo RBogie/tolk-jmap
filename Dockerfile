@@ -10,7 +10,7 @@
 # the same file the image contains.
 #
 # Base image and tools are pinned by version and digest or checksum.
-FROM --platform=$BUILDPLATFORM rust:1.100.0-trixie@sha256:e19840879045c951c905d0eaa9887f3439c62000e429963371b376bac8d38c31 AS build
+FROM --platform=$BUILDPLATFORM rust:1.100.0-trixie@sha256:e84068000361bf3d4a5ba2b7647f62893528b1eb9f847d7a23b493f5ce8ea254 AS build
 ARG BUILDARCH
 ARG TARGETARCH
 ARG TARGETVARIANT
